@@ -1,0 +1,36 @@
+{
+  "version": "1.0.0",
+  "metadata": {
+    "name": "react",
+    "kind": "extension",
+    "layer": "frontend",
+    "type": "react",
+    "description": "React frontend configuration extension for frontend modules",
+    "author": "Genesis2",
+    "tags": ["react", "frontend", "typescript", "vite", "configuration"],
+    "documentation": "https://react.dev/"
+  },
+  "requirements": {
+    "runtime": {
+      "node": ">=18.0.0"
+    },
+    "build": {
+      "npm": ">=8.0.0",
+      "vite": ">=5.0.0"
+    },
+    "compatibility": {
+      "os": ["linux", "darwin", "windows"],
+      "arch": ["x64", "arm64"]
+    }
+  },
+  "generation": {
+    "transformations": {
+      "replacements": [
+        {
+          "files": ["**/*.ts", "**/*.tsx"],
+          "operations": []
+        }
+      ]
+    }
+  }
+}
