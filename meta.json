@@ -24,6 +24,12 @@
     }
   },
   "generation": {
+    "templates": {
+      "mustache": [
+        ".env.mustache",
+        ".env.production.mustache"
+      ]
+    },
     "transformations": {
       "replacements": [
         {
